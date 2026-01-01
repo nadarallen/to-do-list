@@ -1,43 +1,38 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
-node_modules/
-
 # Expo
 .expo/
-dist/
-web-build/
-expo-env.d.ts
-
-# Native
-.kotlin/
-*.orig.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
 
-# Metro
-.metro-health-check*
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
 
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+# Mac
 .DS_Store
-*.pem
 
-# local env files
-.env*.local
+# Android/IntelliJ
+.idea
+android/.gradle
+android/app/build
+android/build
+*.iml
+local.properties
 
-# typescript
-*.tsbuildinfo
+# iOS
+ios/Pods
+ios/build
+ios/*.xcworkspace
+# Keep the Podfile.lock usually, but sometimes ignored in Expo managed workflow if strict. 
+# Standard Expo managed flow usually doesn't have ios/android folders unless ejected/prebuild.
+# This project seems managed but user might run prebuild.
 
-app-example
+# Typescript
+tsconfig.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# Env
+.env
+.env.local
